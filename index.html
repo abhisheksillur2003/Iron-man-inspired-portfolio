@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABHI.REACTOR // HUD PORTFOLIO</title>
+    <meta name="description"
+        content="Personal portfolio of a tech visionary, styled after the Abhi.Reactor HUD interface.">
+
+    <!-- FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto+Mono:wght@300;400;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css?v=1.1">
+</head>
+
+<body>
+    <!-- INITIALIZATION OVERLAY -->
+    <div id="init-sequence" class="init-overlay">
+        <div class="init-text">
+            <p id="init-line-1">WELCOME...</p>
+            <p id="init-line-2">TO...</p>
+            <p id="init-line-3">MY SPACE...</p>
+        </div>
+    </div>
+
+    <!-- HUD BACKGROUND ELEMENTS -->
+    <div class="hud-frame top-left"></div>
+    <div class="hud-frame top-right"></div>
+    <div class="hud-frame bottom-left"></div>
+    <div class="hud-frame bottom-right"></div>
+
+    <header>
+        <nav class="hud-nav">
+            <div class="nav-logo">
+                <div class="mini-reactor-wrapper">
+                    <div class="arc-reactor mini-reactor arc-pulse">
+                        <div class="arc-inner"></div>
+                        <div class="arc-core"></div>
+                        <div class="arc-segments outer">
+                            <div class="segment"></div>
+                            <div class="segment"></div>
+                            <div class="segment"></div>
+                            <div class="segment"></div>
+                            <div class="segment"></div>
+                            <div class="segment"></div>
+                            <div class="segment"></div>
+                            <div class="segment"></div>
+                            <div class="segment"></div>
+                            <div class="segment"></div>
+                            <div class="segment"></div>
+                            <div class="segment"></div>
+                        </div>
+                        <div class="arc-segments inner">
+                            <div class="segment"></div>
+                            <div class="segment"></div>
+                            <div class="segment"></div>
+                            <div class="segment"></div>
+                            <div class="segment"></div>
+                            <div class="segment"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="logo-text">
+                    <span class="glow-text-red">ABHI</span>.REACTOR
+                </div>
+            </div>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#mission" class="nav-item">THE MISSION</a></li>
+                <li><a href="#armory" class="nav-item">THE ARMORY</a></li>
+                <li><a href="#specs" class="nav-item">TECH SPECS</a></li>
+                <li><a href="#transmission" class="nav-item">TRANSMISSION</a></li>
+                <li><a href="#" class="nav-item" id="admin-link">UPDATE PROJECTS</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="hud-container">
+        <!-- HERO SECTION: ARC REACTOR -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1 class="main-title">ABHI.REACTOR <br><span class="subtitle">PROTOCOL MARK-2003</span></h1>
+                <p class="status-text">[ STATUS: <span class="glow-text-gold">ACTIVE</span> | CLEARANCE: <span
+                        class="glow-text-red">LEVEL 10</span> ]</p>
+                <div class="hero-actions">
+                    <button class="btn-stark" onclick="location.href='#armory'">ACCESS DATABASE</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- MISSION SECTION -->
+        <section id="mission" class="hud-panel">
+            <h2 class="hud-header">THE MISSION</h2>
+            <div class="panel-body">
+                <p>Hello, I'm <span class="glow-text-gold">ABHISHEK S ILLUR</span>, a Full-Stack Engineer and Tech
+                    Visionary. I build high-performance applications that push the boundaries of what's possible.</p>
+                <p>Specializing in advanced architectures, seamless user experiences, and robust backend systems. Like a
+                    suit of armor, my code is built for resilience and power.</p>
+            </div>
+        </section>
+
+        <!-- ARMORY SECTION (PROJECTS) -->
+        <section id="armory" class="armory-section">
+            <h2 class="hud-header">THE ARMORY</h2>
+            <div class="project-grid">
+                <!-- Project Card 1 -->
+                <div class="project-card hud-panel">
+                    <h3 class="project-title">PROJECT: QUANT LENS</h3>
+                    <p class="project-desc">Built a Python-based financial data analysis project to download and process
+                        historical stock market data for time-series analysis and visualization.</p>
+                    <div class="project-meta">
+                        <span>[ PYTHON ]</span> <span>[ Y-FINANCE ]</span> <span>[ MATPLOTLIB ]</span>
+                    </div>
+                    <button class="btn-stark small">VIEW SPECS</button>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="project-card hud-panel">
+                    <h3 class="project-title">PROJECT: JARVIS-LITE</h3>
+                    <p class="project-desc">A lightweight voice assistant with personalized workspace automation.</p>
+                    <div class="project-meta">
+                        <span>[ PYTHON ]</span> <span>[ OPENAI ]</span> <span>[ RUST ]</span>
+                    </div>
+                    <button class="btn-stark small">VIEW SPECS</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- TECH SPECS SECTION -->
+        <section id="specs" class="specs-section">
+            <h2 class="hud-header">TECH SPECS</h2>
+            <div class="specs-grid">
+                <div class="spec-category">
+                    <h3>SYSTEM CORE</h3>
+                    <div class="skill-bar">
+                        <div class="skill-label">JAVA</div>
+                        <div class="skill-progress">
+                            <div class="progress-fill" style="width: 85%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-label">PYTHON</div>
+                        <div class="skill-progress">
+                            <div class="progress-fill" style="width: 70%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-label">C - PROGRAMMING</div>
+                        <div class="skill-progress">
+                            <div class="progress-fill" style="width: 80%;"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="spec-category">
+                    <h3>FRAMEWORKS</h3>
+                    <div class="skill-bar">
+                        <div class="skill-label">REACT / NEXT.JS</div>
+                        <div class="skill-progress">
+                            <div class="progress-fill" style="width: 65%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-label">SPRINGBOOT</div>
+                        <div class="skill-progress">
+                            <div class="progress-fill" style="width: 60%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TRANSMISSION SECTION -->
+        <section id="transmission" class="hud-panel">
+            <h2 class="hud-header">SEND TRANSMISSION</h2>
+            <form class="stark-form">
+                <div class="form-row">
+                    <div class="input-group">
+                        <label>[ IDENTIFIER ]</label>
+                        <input type="text" placeholder="YOUR NAME">
+                    </div>
+                    <div class="input-group">
+                        <label>[ FREQUENCY ]</label>
+                        <input type="email" placeholder="YOUR EMAIL">
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label>[ DATA PACKET ]</label>
+                    <textarea placeholder="MESSAGE"></textarea>
+                </div>
+                <button type="submit" class="btn-stark">UPLOAD DATA</button>
+            </form>
+        </section>
+
+        <!-- AUTH OVERLAY -->
+        <div id="auth-overlay" class="init-overlay" style="display: none;">
+            <div class="hud-panel auth-panel">
+                <h2 class="glow-text-red">CLEARANCE REQUIRED</h2>
+                <p>ENTER ACCESS CODE TO PROCEED</p>
+                <input type="password" id="admin-pass" placeholder="********">
+                <div class="auth-actions">
+                    <button id="auth-submit" class="btn-stark small">AUTHENTICATE</button>
+                    <button id="auth-close" class="btn-stark small">CANCEL</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ADMIN CONSOLE -->
+        <div id="admin-console" class="hud-overlay" style="display: none;">
+            <div class="hud-container">
+                <section class="hud-panel">
+                    <h2 class="hud-header">PROJECT MANAGEMENT / UPDATE</h2>
+
+                    <!-- ADD SECTION -->
+                    <div class="admin-section">
+                        <h3>[ DEPLOY NEW ASSET ]</h3>
+                        <form id="project-form" class="stark-form">
+                            <div class="input-group">
+                                <label>[ PROJECT TITLE ]</label>
+                                <input type="text" id="proj-title" placeholder="e.g. PROJECT: TITAN" required>
+                            </div>
+                            <div class="input-group">
+                                <label>[ DATA DESCRIPTION ]</label>
+                                <textarea id="proj-desc" placeholder="Details of the project..." required></textarea>
+                            </div>
+                            <div class="input-group">
+                                <label>[ TECH STACK ]</label>
+                                <input type="text" id="proj-tech" placeholder="e.g. REACT, NODE.JS, AWS" required>
+                            </div>
+                            <button type="submit" class="btn-stark">DEPLOY PROJECT</button>
+                        </form>
+                    </div>
+
+                    <hr class="admin-divider">
+
+                    <!-- MANAGE SECTION -->
+                    <div class="admin-section">
+                        <h3>[ MANAGE EXISTING ASSETS ]</h3>
+                        <div id="admin-project-list" class="admin-list">
+                            <!-- Projects will be rendered here for deletion -->
+                        </div>
+                    </div>
+
+                    <div class="auth-actions" style="margin-top: 2rem;">
+                        <button type="button" id="admin-close" class="btn-stark">EXIT UPDATE MODE</button>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; ALL RIGHTS RESERVED // DESIGNED BY <span class="glow-text-red">ABHISHEK</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js?v=1.1"></script>
+</body>
+
+</html>
